@@ -48,4 +48,5 @@
 ### 📫 Contato
 
 - GitHub: [@yasminayumi8](https://github.com/yasminayumi8)
+- Email: ayumiishi607@gmail.com
 
